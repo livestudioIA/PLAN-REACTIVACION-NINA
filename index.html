@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nina Tapuy: Estrategia de Relanzamiento</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f0f4f8;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #F72585, #7209B7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .kpi-card {
+            background-color: white;
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            text-align: center;
+        }
+        .milestone-line {
+            position: absolute;
+            left: 50%;
+            top: 2.5rem;
+            bottom: 0;
+            width: 4px;
+            background-color: #4361EE;
+            transform: translateX(-50%);
+        }
+        .milestone-dot {
+            position: absolute;
+            left: 50%;
+            width: 24px;
+            height: 24px;
+            border-radius: 9999px;
+            background-color: #F72585;
+            transform: translateX(-50%);
+            border: 4px solid #f0f4f8;
+        }
+        .milestone-content {
+            width: calc(50% - 2rem);
+        }
+        .milestone-right {
+            align-self: flex-end;
+        }
+        .header-image-bg {
+            background-size: cover;
+            background-position: center;
+            border-radius: 0.75rem;
+            padding-top: 4rem;
+            padding-bottom: 4rem;
+        }
+        .instagram-carousel .swiper-button-prev,
+        .instagram-carousel .swiper-button-next {
+            color: white;
+            background-color: rgba(0, 0, 0, 0.3);
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            --swiper-navigation-size: 15px;
+        }
+        .instagram-carousel .swiper-pagination-bullet-active {
+            background-color: #4361EE;
+        }
+        .like-icon.liked {
+            fill: #ef4444; /* Tailwind red-500 */
+            stroke: #ef4444;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <div class="container mx-auto p-4 md:p-8">
+        
+        <!-- NOTA: Puedes cambiar la URL de la imagen de fondo en el 'style' de este header -->
+        <header class="text-center mb-12 header-image-bg" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('assets/freepik__portrait-photo-of-ninatapuy24-beautiful-25yearold-__36576.jpeg');">
+            <h1 class="text-4xl md:text-6xl font-bold text-white">Plan de Reactivación: Nina Tapuy 2.0</h1>
+            <p class="text-lg md:text-xl text-gray-200 mt-4 max-w-4xl mx-auto">Una estrategia integral para reconectar, crecer y monetizar a la primera influencer IA de Ecuador.</p>
+        </header>
+
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold text-center mb-8">Diagnóstico Actual</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="kpi-card">
+                    <h3 class="text-xl font-semibold text-gray-500">Inactividad</h3>
+                    <p class="text-5xl font-bold my-2" style="color: #4361EE;">+5 Meses</p>
+                    <p class="text-gray-600">Desde la última publicación el 22 de abril de 2025.</p>
+                </div>
+                <div class="kpi-card">
+                    <h3 class="text-xl font-semibold text-gray-500">Engagement Instagram</h3>
+                    <p class="text-5xl font-bold my-2" style="color: #F72585;">0.39%</p>
+                    <p class="text-gray-600">Muy por debajo del promedio para influencers de su nicho.</p>
+                </div>
+                <div class="kpi-card">
+                    <h3 class="text-xl font-semibold text-gray-500">Engagement TikTok</h3>
+                    <p class="text-5xl font-bold my-2" style="color: #7209B7;">0.74%</p>
+                    <p class="text-gray-600">Potencial de crecimiento con contenido de formato corto.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-white rounded-lg shadow-md p-6 md:p-8 mb-12">
+            <h2 class="text-3xl font-bold text-center mb-4">Contexto: La Pausa Estratégica</h2>
+            <p class="text-center text-gray-600 mb-4 max-w-3xl mx-auto">La falta de actividad fue una respuesta directa a la polémica que afectó a la influencer tras su lanzamiento. Como la primera influencer IA de Ecuador, Nina generó un debate importante que, si bien la puso en el foco mediático, también ralentizó el crecimiento orgánico. Ahora, con un panorama más claro, aprovecharemos este "re-lanzamiento" para construir sobre esa base y recuperar la conexión con nuestra audiencia, transformando el desafío inicial en un nuevo punto de partida.</p>
+        </section>
+
+        <section class="bg-white rounded-lg shadow-md p-6 md:p-8 mb-12">
+            <h2 class="text-3xl font-bold text-center mb-8">El Potencial: Pilares de Contenido</h2>
+            <p class="text-center text-gray-600 mb-8 max-w-3xl mx-auto">Para reconectar, debemos volver a su esencia. Su personalidad alegre y sociable se canalizará a través de estos intereses clave, que resuenan con audiencias conscientes y modernas.</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div>
+                    <div class="p-6 bg-blue-50 rounded-lg">
+                        <span class="text-4xl">🌎</span>
+                        <h3 class="text-2xl font-bold mt-4 mb-2" style="color: #4361EE;">Derechos y Causas</h3>
+                        <p class="text-gray-700">Animales, cultura, medio ambiente y movilidad sostenible. Contenido con propósito que inspira acción.</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="p-6 bg-pink-50 rounded-lg">
+                        <span class="text-4xl">🎨</span>
+                        <h3 class="text-2xl font-bold mt-4 mb-2" style="color: #F72585;">Cultura y Raíces</h3>
+                        <p class="text-gray-700">Moda, festividades y viajes que celebran la riqueza de Ecuador. Conectando lo local con lo global.</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="p-6 bg-purple-50 rounded-lg">
+                        <span class="text-4xl">🧘‍♀️</span>
+                        <h3 class="text-2xl font-bold mt-4 mb-2" style="color: #7209B7;">Estilo de Vida</h3>
+                        <p class="text-gray-700">Naturaleza, ejercicio y nutrición tradicional. Bienestar integral desde una perspectiva auténtica.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold text-center mb-8">Estrategia de Crecimiento por Fases (12 Semanas)</h2>
+             <div class="relative flex flex-col p-4">
+                <div class="milestone-line hidden sm:block"></div>
+
+                <div class="relative flex flex-col sm:flex-row items-center mb-12">
+                    <div class="milestone-dot hidden sm:block"></div>
+                    <div class="bg-white rounded-lg shadow-md p-6 w-full sm:milestone-content">
+                        <h3 class="text-2xl font-bold" style="color: #4361EE;">Fase 1: Reconexión (Semanas 1-4)</h3>
+                        <p class="font-semibold text-gray-600 mb-2">Objetivo: Reactivar la comunidad y establecer un nuevo ritmo de contenido.</p>
+                        <ul class="list-disc list-inside text-gray-700 space-y-1">
+                            <li>Anuncio de regreso y nueva misión.</li>
+                            <li>Contenido interactivo (encuestas, Q&A).</li>
+                            <li>Reintroducción de sus pilares de contenido.</li>
+                            <li>Colaboración inicial (no pagada) con una ONG local.</li>
+                        </ul>
+                        <p class="font-bold mt-3 text-lg">Meta Engagement: <span class="text-green-500">1.5% - 2.0%</span></p>
+                    </div>
+                </div>
+
+                <div class="relative flex flex-col sm:flex-row items-center mb-12">
+                    <div class="milestone-dot hidden sm:block"></div>
+                    <div class="bg-white rounded-lg shadow-md p-6 w-full sm:milestone-content sm:milestone-right">
+                        <h3 class="text-2xl font-bold" style="color: #F72585;">Fase 2: Expansión (Semanas 5-8)</h3>
+                        <p class="font-semibold text-gray-600 mb-2">Objetivo: Alcanzar nuevas audiencias y aumentar la visibilidad.</p>
+                        <ul class="list-disc list-inside text-gray-700 space-y-1">
+                            <li>Participación activa en tendencias de TikTok.</li>
+                            <li>Uso estratégico de audios virales.</li>
+                            <li>Lanzamiento de un reto para la comunidad (ej. #EcuadorSostenibleConNina).</li>
+                            <li>Contenido de mayor producción (Reels y TikToks).</li>
+                        </ul>
+                         <p class="font-bold mt-3 text-lg">Meta Engagement: <span class="text-green-500">3.0% - 4.0%</span></p>
+                    </div>
+                </div>
+
+                <div class="relative flex flex-col sm:flex-row items-center">
+                    <div class="milestone-dot hidden sm:block"></div>
+                    <div class="bg-white rounded-lg shadow-md p-6 w-full sm:milestone-content">
+                        <h3 class="text-2xl font-bold" style="color: #7209B7;">Fase 3: Monetización (Semanas 9-12)</h3>
+                        <p class="font-semibold text-gray-600 mb-2">Objetivo: Consolidar la marca y asegurar colaboraciones pagadas.</p>
+                        <ul class="list-disc list-inside text-gray-700 space-y-1">
+                            <li>Creación de un nuevo media kit con métricas actualizadas.</li>
+                            <li>Prospección activa de marcas alineadas a sus valores.</li>
+                            <li>Negociación del primer contrato con los nuevos precios.</li>
+                            <li>Ejecución y promoción de la primera campaña pagada.</li>
+                        </ul>
+                         <p class="font-bold mt-3 text-lg">Meta Engagement: <span class="text-green-500">5.0%+</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <h3 class="text-2xl font-bold text-center mb-4">Proyección de Engagement</h3>
+                <p class="text-center text-gray-600 mb-4">Visualizamos un crecimiento sostenido al aplicar la estrategia, justificando así la inversión de las marcas.</p>
+                <div class="chart-container">
+                    <canvas id="engagementChart"></canvas>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <h3 class="text-2xl font-bold text-center mb-4">Evolución del Valor de Paquetes</h3>
+                 <p class="text-center text-gray-600 mb-4">El aumento del engagement se traduce directamente en un mayor valor de mercado y retorno para los colaboradores.</p>
+                <div class="chart-container">
+                    <canvas id="packagesChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-gray-800 text-white rounded-lg shadow-md p-6 md:p-8">
+            <h2 class="text-3xl font-bold text-center mb-8">Herramientas para Optimizar el Flujo de Trabajo</h2>
+            <p class="text-center text-gray-300 mb-8 max-w-3xl mx-auto">Para enfocarnos en la creatividad y la estrategia, podemos simplificar el proceso técnico con estas herramientas de IA y edición.</p>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
+                <div class="bg-gray-700 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-2" style="color: #4CC9F0;">Generación de Imágenes</h3>
+                    <p class="text-gray-300"><strong>Midjourney / Leonardo.AI:</strong> Para crear visuales de alta calidad y consistentes con la identidad de Nina, desde sus outfits hasta los escenarios de sus viajes virtuales.</p>
+                </div>
+                <div class="bg-gray-700 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-2" style="color: #4CC9F0;">Edición de Video</h3>
+                    <p class="text-gray-300"><strong>CapCut / DaVinci Resolve:</strong> Para editar Reels y TikToks de forma ágil, añadir efectos, música en tendencia y subtítulos dinámicos, optimizando el contenido para cada plataforma.</p>
+                </div>
+                <div class="bg-gray-700 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-2" style="color: #4CC9F0;">Animación y Voz</h3>
+                    <p class="text-gray-300"><strong>HeyGen / D-ID & ElevenLabs:</strong> Para animar las imágenes estáticas de Nina y darle una voz natural y expresiva, creando videos donde pueda "hablar" directamente con su audiencia.</p>
+                </div>
+                <div class="bg-gray-700 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-2" style="color: #4CC9F0;">Investigación y Tendencias</h3>
+                    <p class="text-gray-300"><strong>Analista de Contenido:</strong> Una persona dedicada a monitorear noticias, eventos, coyuntura y datos sobre los temas de interés de Nina para asegurar que el contenido sea relevante y de valor para la audiencia.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="p-12">
+            <h2 class="text-3xl font-bold text-center mb-8">Así se Verá el Nuevo Feed</h2>
+            <div class="max-w-lg mx-auto bg-white border border-gray-200 rounded-lg overflow-hidden shadow-md">
+                <!-- Post Header -->
+                <div class="flex items-center p-3 border-b border-gray-200">
+                    <img class="w-10 h-10 rounded-full object-cover" src="assets/freepik__portrait-photo-of-ninatapuy24-beautiful-25yearold-__36576.jpeg" alt="Nina Tapuy profile">
+                    <span class="ml-3 font-semibold">ninatapuy24</span>
+                </div>
+
+                <!-- Swiper Carousel -->
+                <div class="swiper instagram-carousel">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide"><img src="assets/freepik__portrait-photo-of-ninatapuy24-beautiful-25yearold-__36574.jpeg" class="w-full h-auto" alt="Post image 1"></div>
+                        <div class="swiper-slide"><img src="assets/freepik__portrait-photo-of-ninatapuy24-beautiful-25yearold-__36575.jpeg" class="w-full h-auto" alt="Post image 2"></div>
+                        <div class="swiper-slide"><img src="assets/freepik__portrait-photo-of-ninatapuy24-beautiful-25yearold-__36576.jpeg" class="w-full h-auto" alt="Post image 3"></div>
+                        <div class="swiper-slide"><img src="assets/freepik__portrait-photo-of-ninatapuy24-beautiful-25yearold-__36577.jpeg" class="w-full h-auto" alt="Post image 4"></div>
+                    </div>
+                    <!-- Pagination -->
+                    <div class="swiper-pagination"></div>
+                    <!-- Navigation -->
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                </div>
+
+                <!-- Action Buttons & Caption -->
+                <div class="p-4">
+                    <div class="flex items-center space-x-4 mb-2">
+                        <button class="like-btn">
+                            <svg class="w-7 h-7 like-icon transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 016.364 0L12 7.636l1.318-1.318a4.5 4.5 0 016.364 6.364L12 20.364l-7.682-7.682a4.5 4.5 0 010-6.364z"></path></svg>
+                        </button>
+                        <button><svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path></svg></button>
+                        <button><svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path></svg></button>
+                    </div>
+                    <div class="text-sm">
+                        <p><span class="font-semibold">ninatapuy24</span> ¡De vuelta y con más fuerza! 💚 Explorando la belleza de nuestras raíces y luchando por un futuro más sostenible. ¿Qué causa te mueve a ti? #NinaIsBack #EcuadorSostenible #CulturaViva</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold text-center mb-8">Y Así se Verá en Video</h2>
+            <div class="max-w-lg mx-auto bg-white border border-gray-200 rounded-lg overflow-hidden shadow-md">
+                <!-- Post Header -->
+                <div class="flex items-center p-3 border-b border-gray-200">
+                    <img class="w-10 h-10 rounded-full object-cover" src="assets/freepik__portrait-photo-of-ninatapuy24-beautiful-25yearold-__36576.jpeg" alt="Nina Tapuy profile">
+                    <span class="ml-3 font-semibold">ninatapuy24</span>
+                </div>
+
+                <!-- Video Player -->
+                <video class="w-full h-auto" controls autoplay muted loop playsinline>
+                    <source src="assets/VID RENDER TEST.mp4" type="video/mp4">
+                    Tu navegador no soporta la etiqueta de video.
+                </video>
+
+                <!-- Action Buttons & Caption -->
+                <div class="p-4">
+                    <div class="flex items-center space-x-4 mb-2">
+                        <button class="like-btn">
+                            <svg class="w-7 h-7 like-icon transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 016.364 0L12 7.636l1.318-1.318a4.5 4.5 0 016.364 6.364L12 20.364l-7.682-7.682a4.5 4.5 0 010-6.364z"></path></svg>
+                        </button>
+                        <button><svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path></svg></button>
+                        <button><svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path></svg></button>
+                    </div>
+                    <div class="text-sm">
+                        <p><span class="font-semibold">ninatapuy24</span> ¡Dando vida a las ideas! ✨ Este es solo un adelanto de todo lo que se viene. Prepárense para ver a Nina en movimiento. #AI #VirtualInfluencer #Tech</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    <script>
+        const wrapLabel = (label) => {
+            const maxLength = 16;
+            if (label.length <= maxLength) {
+                return label;
+            }
+            const words = label.split(' ');
+            const lines = [];
+            let currentLine = '';
+            for (const word of words) {
+                if ((currentLine + ' ' + word).length > maxLength && currentLine.length > 0) {
+                    lines.push(currentLine);
+                    currentLine = word;
+                } else {
+                    if (currentLine.length > 0) {
+                        currentLine += ' ' + word;
+                    } else {
+                        currentLine = word;
+                    }
+                }
+            }
+            lines.push(currentLine);
+            return lines;
+        };
+
+        const tooltipTitleCallback = (tooltipItems) => {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            if (Array.isArray(label)) {
+                return label.join(' ');
+            } else {
+                return label;
+            }
+        };
+        
+        const engagementCtx = document.getElementById('engagementChart').getContext('2d');
+        const engagementChart = new Chart(engagementCtx, {
+            type: 'bar',
+            data: {
+                labels: ['Instagram', 'TikTok'],
+                datasets: [{
+                    label: 'Actual',
+                    data: [0.39, 0.74],
+                    backgroundColor: '#F72585',
+                    borderColor: '#F72585',
+                    borderWidth: 1
+                }, {
+                    label: 'Objetivo a 3 Meses',
+                    data: [5, 5],
+                    backgroundColor: '#4361EE',
+                    borderColor: '#4361EE',
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        ticks: {
+                            callback: function(value) {
+                                return value + '%'
+                            }
+                        }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        position: 'top',
+                    },
+                    tooltip: {
+                        callbacks: {
+                           title: tooltipTitleCallback
+                        }
+                    }
+                }
+            }
+        });
+
+        const packagesCtx = document.getElementById('packagesChart').getContext('2d');
+        const packagesChart = new Chart(packagesCtx, {
+            type: 'line',
+            data: {
+                labels: ['Estado Actual', wrapLabel('Meta Fase 1'), wrapLabel('Meta Fase 2'), wrapLabel('Meta Fase 3')],
+                datasets: [{
+                    label: 'Valor Paquete Básico ($)',
+                    data: [500, 800, 1200, 1500],
+                    backgroundColor: '#4361EE50',
+                    borderColor: '#4361EE',
+                    borderWidth: 3,
+                    fill: true,
+                    tension: 0.4
+                }, {
+                    label: 'Valor Paquete Premium ($)',
+                    data: [1500, 2200, 3500, 5000],
+                    backgroundColor: '#F7258550',
+                    borderColor: '#F72585',
+                    borderWidth: 3,
+                    fill: true,
+                    tension: 0.4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        ticks: {
+                            callback: function(value) {
+                                return '$' + value;
+                            }
+                        }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        position: 'top',
+                    },
+                    tooltip: {
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        }
+                    }
+                }
+            }
+        });
+
+        // Instagram Carousel
+        const swiper = new Swiper('.instagram-carousel', {
+            loop: true,
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+        });
+
+        // Like button functionality
+        const likeButtons = document.querySelectorAll('.like-btn');
+        likeButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const likeIcon = button.querySelector('.like-icon');
+                likeIcon.classList.toggle('liked');
+            });
+        });
+    </script>
+</body>
+</html>
